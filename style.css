@@ -345,7 +345,8 @@ svg {
   width: 54px;
   height: 54px;
   border: 0;
-  border-radius: 50%;
+  border-radius: 12px;
+  background-size: 20px;
   background: var(--light) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%231b3d2f' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M7.5 3l9 9-9 9'/%3E%3C/svg%3E") center / 22px no-repeat;
   translate: 0 -50%;
 }
@@ -362,6 +363,9 @@ svg {
 @media (max-width: 1199px) {
   .card.is-next {
     display: none;
+  }
+  .slider {
+    column-gap: 18px;
   }
 }
 
