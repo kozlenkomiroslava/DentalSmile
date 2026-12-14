@@ -1,0 +1,509 @@
+<!doctype html>
+<html lang="uk">
+
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Dental Smile</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,400;0,500;0,600;0,700;1,400&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
+</head>
+
+<body>
+    <!-- Іконки -->
+    <svg class="sprite" aria-hidden="true">
+        <symbol id="i-instagram" viewBox="0 0 24 24">
+            <rect x="3" y="3" width="18" height="18" rx="5" />
+            <circle cx="12" cy="12" r="4" />
+            <circle cx="17" cy="7" r=".6" />
+        </symbol>
+
+        <symbol id="i-youtube" viewBox="0 0 24 24">
+            <rect x="2.500" y="5.500" width="19" height="13" rx="3.500" />
+            <path d="M10 9l5 3-5 3z" />
+        </symbol>
+
+        <symbol id="i-linkedin" viewBox="0 0 24 24">
+            <circle cx="5" cy="5" r="2" />
+            <path
+                d="M3.500 9h3v12h-3zM10 9h3v2c.8-1.4 2.2-2.2 4-2.2 2.800 0 4 1.800 4 4.800V21h-3v-7c0-1.500-.5-2.500-2-2.500s-3 1-3 3V21h-3z" />
+        </symbol>
+
+        <symbol id="i-person" viewBox="0 0 24 24">
+            <circle cx="12" cy="8" r="4" />
+            <path d="M4 21c1-4 4-6 8-6s7 2 8 6" />
+        </symbol>
+
+        <symbol id="i-tech" viewBox="0 0 24 24">
+            <path d="M12 21c-5 0-9-4-9-9s4-9 9-9 9 4 9 9-3 6-6 6" />
+            <circle cx="12" cy="12" r="5" />
+            <circle cx="12" cy="12" r="1.500" />
+        </symbol>
+
+        <symbol id="i-team" viewBox="0 0 24 24">
+            <circle cx="12" cy="8" r="3" />
+            <circle cx="4.500" cy="10" r="2" />
+            <circle cx="19.500" cy="10" r="2" />
+            <path d="M7 19c0-3 2-5 5-5s5 2 5 5M1 18c0-2 1.500-3.500 4-3.500M23 18c0-2-1.500-3.500-4-3.500" />
+        </symbol>
+
+        <symbol id="i-safe" viewBox="0 0 24 24">
+            <path d="M7 7V3h14v14h-4M3 7h14v14H3z" />
+            <circle cx="10" cy="13" r="2" />
+            <path d="M10 15v3" />
+        </symbol>
+    </svg>
+
+    <!-- Шапка -->
+    <header class="header">
+        <a class="logo" href="#">Dental Smile</a>
+
+        <button class="burger" type="button" aria-label="Відкрити меню" aria-expanded="false" aria-controls="menu">
+            <span></span>
+            <span></span>
+            <span></span>
+        </button>
+
+        <div class="menu" id="menu">
+            <nav class="menu__nav">
+                <a href="#about">Про нас</a>
+                <a href="#services">Послуги</a>
+                <a href="#doctors">Лікарі</a>
+                <a href="#faq">FAQ</a>
+                <a href="#cases">До/Після</a>
+            </nav>
+
+            <a class="btn menu__btn" href="tel:+380441234567">Записатись</a>
+
+            <ul class="socials">
+                <li>
+                    <a href="https://www.instagram.com/" target="_blank" rel="noopener" aria-label="Instagram">
+                        <svg>
+                            <use href="#i-instagram" />
+                        </svg>
+                    </a>
+                </li>
+                <li>
+                    <a href="https://www.youtube.com/" target="_blank" rel="noopener" aria-label="YouTube">
+                        <svg>
+                            <use href="#i-youtube" />
+                        </svg>
+                    </a>
+                </li>
+                <li>
+                    <a href="https://www.linkedin.com/" target="_blank" rel="noopener" aria-label="LinkedIn">
+                        <svg>
+                            <use href="#i-linkedin" />
+                        </svg>
+                    </a>
+                </li>
+            </ul>
+        </div>
+    </header>
+
+    <main>
+        <!-- Головний екран -->
+        <section class="hero dark">
+            <h1 class="hero__title">
+                Усмішка,<br>
+                якою ви пишаєтеся
+            </h1>
+
+            <p class="hero__sub">Лікуємо без болю і пояснюємо без складних слів.</p>
+
+            <div class="hero__intro">
+                <p>
+                    Dental Smile — це не просто стоматологія. Це турбота, яка починається з першого
+                    знайомства і залишається з вами надовго.
+                </p>
+                <a class="btn" href="tel:+380441234567">Записатись</a>
+            </div>
+
+            <img class="hero__img" src="images/tooth.png" alt="Зубний імплант">
+
+            <ul class="stats">
+                <li>
+                    <b>15+</b>
+                    <span>років досвіду</span>
+                </li>
+                <li>
+                    <b>4 800</b>
+                    <span>щасливих пацієнтів</span>
+                </li>
+                <li>
+                    <b>0</b>
+                    <span>болю завдяки сучасній анестезії</span>
+                </li>
+            </ul>
+        </section>
+
+        <!-- Про нас -->
+        <section class="about section" id="about">
+            <h2 class="title">Про нас</h2>
+            <p class="subtitle">Посмішка — це більше, ніж просто здорові зуби.</p>
+
+            <div class="about__text">
+                <p>
+                    Dental Smile народилася з простої ідеї: стоматологія має бути місцем, куди
+                    приходять без страху, а виходять із впевненістю та щирою посмішкою.
+                </p>
+                <p>
+                    Ми хотіли створити клініку, у якій поєднуються сучасні технології,
+                    професіоналізм лікарів та особлива увага до кожного пацієнта. Місце, де людина
+                    відчуває себе комфортно, знає, що її почують, і може довірити нам найцінніше —
+                    своє здоров'я.
+                </p>
+                <p>
+                    З часом ця ідея перетворилася на Dental Smile — простір турботи, естетики та
+                    якісної стоматології.
+                </p>
+            </div>
+
+            <h3 class="about__question">Що робить нас особливими?</h3>
+
+            <ul class="features">
+                <li>
+                    <svg>
+                        <use href="#i-person" />
+                    </svg>
+                    <p>
+                        <b>Індивідуальний підхід.</b>
+                        Ми враховуємо потреби, побажання та особливості кожного пацієнта.
+                    </p>
+                </li>
+                <li>
+                    <svg>
+                        <use href="#i-tech" />
+                    </svg>
+                    <p>
+                        <b>Сучасні технології.</b>
+                        Використовуємо актуальні методи діагностики та лікування.
+                    </p>
+                </li>
+                <li>
+                    <svg>
+                        <use href="#i-team" />
+                    </svg>
+                    <p>
+                        <b>Команда професіоналів.</b>
+                        Постійно вдосконалюємо знання та навички.
+                    </p>
+                </li>
+                <li>
+                    <svg>
+                        <use href="#i-safe" />
+                    </svg>
+                    <p>
+                        <b>Комфорт і довіра.</b>
+                        Створюємо атмосферу, у якій прийом стає спокійним і приємним досвідом.
+                    </p>
+                </li>
+            </ul>
+        </section>
+
+        <!-- Послуги -->
+        <section class="services section dark" id="services">
+            <h2 class="title">Послуги</h2>
+            <p class="subtitle">Від профілактики до повного відновлення посмішки.</p>
+
+            <div class="slider">
+                <div class="slider__track">
+                    <article class="card">
+                        <h3>Консультація</h3>
+                        <p>
+                            Оглянемо порожнину рота, відповімо на всі ваші запитання та складемо
+                            персональний план лікування з урахуванням ваших побажань.
+                        </p>
+                        <strong>від 500 грн</strong>
+                    </article>
+
+                    <article class="card">
+                        <h3>Професійна гігієна</h3>
+                        <p>
+                            Дбайливо видаляємо наліт і зубний камінь, поліруємо поверхню зубів і
+                            підказуємо, як доглядати за ними вдома.
+                        </p>
+                        <strong>від 1 800 грн</strong>
+                    </article>
+
+                    <article class="card">
+                        <h3>Лікування карієсу</h3>
+                        <p>
+                            Прибираємо уражені тканини та відновлюємо зуб сучасними матеріалами, щоб
+                            зберегти його форму, колір і здоров’я.
+                        </p>
+                        <strong>від 1 500 грн</strong>
+                    </article>
+
+                    <article class="card">
+                        <h3>Відбілювання</h3>
+                        <p>
+                            Освітлюємо емаль на кілька тонів із турботою про чутливість. Перед
+                            процедурою оцінюємо стан зубів, щоб результат був рівним.
+                        </p>
+                        <strong>від 5 000 грн</strong>
+                    </article>
+
+                    <article class="card">
+                        <h3>Вініри</h3>
+                        <p>
+                            Тонкі керамічні накладки виправляють форму, колір і дрібні вади зубів.
+                            Результат виглядає природно та служить багато років.
+                        </p>
+                        <strong>від 9 000 грн</strong>
+                    </article>
+
+                    <article class="card">
+                        <h3>Коронки</h3>
+                        <p>
+                            Відновлюємо зруйнований зуб міцною коронкою, яка повторює форму й колір
+                            ваших зубів і витримує щоденне навантаження.
+                        </p>
+                        <strong>від 7 000 грн</strong>
+                    </article>
+
+                    <article class="card">
+                        <h3>Брекети</h3>
+                        <p>
+                            Підбираємо систему, що поступово вирівнює зуби та виправляє прикус у
+                            дорослих і дітей. Супроводжуємо вас на кожному етапі.
+                        </p>
+                        <strong>від 15 000 грн</strong>
+                    </article>
+
+                    <article class="card">
+                        <h3>Елайнери</h3>
+                        <p>
+                            Прозорі знімні капи вирівнюють зуби майже непомітно для оточення. Вони
+                            зручні в догляді, а хід лікування ми контролюємо на кожному візиті.
+                        </p>
+                        <strong>від 45 000 грн</strong>
+                    </article>
+                </div>
+
+                <button class="arrow arrow--prev" type="button" aria-label="Попередня послуга"></button>
+                <button class="arrow arrow--next" type="button" aria-label="Наступна послуга"></button>
+            </div>
+        </section>
+
+        <!-- Лікарі -->
+        <section class="doctors section" id="doctors">
+            <h2 class="title">Наші лікарі</h2>
+            <p class="subtitle">Команда, якій можна довірити свою посмішку.</p>
+
+            <div class="doctors__list">
+                <article class="doctor" id="doctor-1">
+                    <img src="images/doctor-1.png" alt="Коваленко Олена Ігорівна">
+                    <h3>Коваленко Олена Ігорівна, ортопед, 9 років досвіду</h3>
+                    <p>Ставить коронки, вініри й імпланти, повертає форму та жувальну функцію зубам.</p>
+                    <q>Мета не лише красиві зуби, а й комфорт щодня.</q>
+                </article>
+
+                <article class="doctor" id="doctor-2">
+                    <img src="images/doctor-2.png" alt="Мельник Андрій Сергійович">
+                    <h3>Мельник Андрій Сергійович, ортодонт, 14 років досвіду</h3>
+                    <p>
+                        Виправляє прикус, вирівнює зуби брекетами й елайнерами. Працює і з дітьми,
+                        і з дорослими.
+                    </p>
+                    <q>Ідеальна посмішка починається з рівного прикусу.</q>
+                </article>
+
+                <article class="doctor" id="doctor-3">
+                    <img src="images/doctor-3.png" alt="Шевчук Ірина Василівна">
+                    <h3>Шевчук Ірина Василівна, терапевт-естетист, 11 років досвіду</h3>
+                    <p>
+                        Лікує карієс без болю, відновлює сколоті й стерті зуби, робить професійне
+                        відбілювання.
+                    </p>
+                    <q>Найкраща реставрація та, яку неможливо помітити.</q>
+                </article>
+            </div>
+        </section>
+
+        <!-- FAQ -->
+        <section class="faq section dark" id="faq">
+            <div class="faq__head">
+                <h2 class="title">Часті запитання</h2>
+                <p>Зібрали відповіді на те, що пацієнти запитують найчастіше перед першим візитом.</p>
+            </div>
+
+            <!-- Відповіді 2–5 у макеті не видно: встав свої -->
+            <div class="faq__list">
+                <details open>
+                    <summary>Як підготуватися до першого візиту?</summary>
+                    <p>
+                        Спеціальної підготовки не потрібно. Почистіть зуби та візьміть із собою
+                        документи й попередні знімки, якщо вони є. На консультації ми оглянемо зуби,
+                        обговоримо ваші побажання та запропонуємо план лікування.
+                    </p>
+                </details>
+
+                <details>
+                    <summary>Чи буде боляче під час лікування?</summary>
+                    <p>Ми використовуємо сучасне знеболення, тож лікування проходить комфортно. Якщо ви хвилюєтеся,
+                        скажіть про це лікарю: ми пояснимо кожен крок і зробимо паузу, коли вам це потрібно.</p>
+                </details>
+
+                <details>
+                    <summary>Скільки триває лікування?</summary>
+                    <p>Це залежить від задачі. Гігієна займає близько години, вініри чи коронки потребують кількох
+                        візитів, а вирівнювання зубів брекетами або елайнерами триває кілька місяців. Точні терміни
+                        лікар називає після огляду.</p>
+                </details>
+
+                <details>
+                    <summary>Як визначається вартість?</summary>
+                    <p>Орієнтовні ціни наведені в розділі «Послуги». Остаточну суму лікар визначає після огляду та погоджує
+                        з вами до початку лікування, без несподіванок.</p>
+                </details>
+
+                <details>
+                    <summary>Як записатися на консультацію?</summary>
+                    <p>Натисніть кнопку «Записатись» на сайті або зателефонуйте нам. Ми підберемо зручний день і час та
+                        нагадаємо про візит.</p>
+                </details>
+            </div>
+        </section>
+
+        <!-- До/Після -->
+        <section class="cases section" id="cases">
+            <h2 class="title">До/Після</h2>
+            <p class="subtitle">
+                Реальні результати наших пацієнтів: потягніть повзунок і порівняйте посмішку до
+                та після лікування.
+            </p>
+
+            <article class="case">
+                <div class="compare">
+                    <img src="images/before (2).jpg" alt="Після лікування">
+                    <img class="compare__before" src="images/after (1).jpg" alt="До лікування">
+                    <input type="range" min="0" max="100" value="50" aria-label="Порівняти до і після">
+                </div>
+
+                <div class="case__info">
+                    <h3>Кейс №1</h3>
+                    <p>
+                        Відновлення естетики посмішки: виправили форму та колір зубів, закрили
+                        проміжки. Тепер посмішка виглядає рівною, світлою та природною.
+                    </p>
+                    <p><b>Термін: 7 місяців</b></p>
+                    <p><b>Лікар: Коваленко Олена Ігорівна</b></p>
+                    <a href="#doctor-1">Більше про лікаря</a>
+                </div>
+            </article>
+
+            <article class="case">
+                <div class="compare">
+                    <img src="images/teeth2(2).jpg" alt="Після лікування">
+                    <img class="compare__before" src="images/teeth2(1).jpg" alt="До лікування">
+                    <input type="range" min="0" max="100" value="50" aria-label="Порівняти до і після">
+                </div>
+
+                <div class="case__info">
+                    <h3>Кейс №2</h3>
+                    <p>
+                        Усунули щілину між верхніми різцями та вирівняли виступаючі верхні зуби.
+                        Прикус став рівним, а посмішка гармонійною.
+                    </p>
+                    <p><b>Термін: 14 місяців</b></p>
+                    <p><b>Лікар: Мельник Андрій Сергійович</b></p>
+                    <a href="#doctor-2">Більше про лікаря</a>
+                </div>
+            </article>
+
+            <article class="case">
+                <div class="compare">
+                    <img src="images/before2(2).png" alt="Після лікування">
+                    <img class="compare__before" src="images/after2(1).png" alt="До лікування">
+                    <input type="range" min="0" max="100" value="50" aria-label="Порівняти до і після">
+                </div>
+
+                <div class="case__info">
+                    <h3>Кейс №3</h3>
+                    <p>
+                        Відновили стерті та сколоті краї передніх зубів, вирівняли лінію посмішки й
+                        повернули природний світлий колір.
+                    </p>
+                    <p><b>Термін: 2 місяці</b></p>
+                    <p><b>Лікар: Шевчук Ірина Василівна</b></p>
+                    <a href="#doctor-3">Більше про лікаря</a>
+                </div>
+            </article>
+
+            <article class="case">
+                <div class="compare">
+                    <img src="images/images(2).jpg" alt="Після лікування">
+                    <img class="compare__before" src="images/images(1).jpg" alt="До лікування">
+                    <input type="range" min="0" max="100" value="50" aria-label="Порівняти до і після">
+                </div>
+
+                <div class="case__info">
+                    <h3>Кейс №4</h3>
+                    <p>
+                        Замінили старі коронки та відновили зруйновані зуби: повернули правильну
+                        форму, світлий колір і комфортне змикання.
+                    </p>
+                    <p><b>Термін: 3 місяці</b></p>
+                    <p><b>Лікар: Коваленко Олена Ігорівна</b></p>
+                    <a href="#doctor-1">Більше про лікаря</a>
+                </div>
+            </article>
+        </section>
+    </main>
+
+    <!-- Підвал -->
+    <footer class="footer dark">
+        <div class="footer__brand">
+            <span>Dental Smile</span>
+            <p>Сучасна стоматологія з турботою про кожного пацієнта.</p>
+        </div>
+
+        <nav class="footer__col">
+            <a href="#about">Про нас</a>
+            <a href="#services">Послуги</a>
+            <a href="#doctors">Лікарі</a>
+            <a href="#faq">FAQ</a>
+            <a href="#cases">До/Після</a>
+        </nav>
+
+        <address class="footer__col">
+            <b>Контакти</b>
+            <span>вул. Прикладна, 12, Київ</span>
+            <a href="tel:+380441234567">+380 44 123 45 67</a>
+            <a class="footer__mail" href="mailto:hello@dentalsmile.ua">hello@dentalsmile.ua</a>
+        </address>
+
+        <div class="footer__col">
+            <b>Графік роботи</b>
+            <span>Пн–Пт 9:00–20:00</span>
+            <span>Сб 10:00–16:00</span>
+            <span>Нд вихідний</span>
+        </div>
+    </footer>
+
+    <!-- Форма запису -->
+    <dialog class="modal" id="booking" aria-labelledby="booking-title">
+      <button class="modal__close" type="button" aria-label="Закрити форму"></button>
+
+      <h2 class="modal__title" id="booking-title">
+        Заповніть форму і ми Вам зателефонуємо.
+      </h2>
+
+      <form class="form">
+        <input type="text" name="name" placeholder="Ім’я та прізвище" aria-label="Ім’я та прізвище" autocomplete="name" required>
+        <input type="tel" name="phone" placeholder="Номер телефону" aria-label="Номер телефону" autocomplete="tel" required>
+        <textarea name="reason" placeholder="Повідомлення (опціонально)" aria-label="Повідомлення"></textarea>
+        <button type="submit">Надіслати</button>
+        <p class="form__status" role="status"></p>
+      </form>
+    </dialog>
+</body>
+
+</html>
